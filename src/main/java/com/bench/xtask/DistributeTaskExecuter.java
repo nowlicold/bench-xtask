@@ -1,7 +1,5 @@
 package com.bench.xtask;
 
-
-import com.bench.lang.base.instance.annotations.Singleton;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -10,7 +8,6 @@ import org.slf4j.LoggerFactory;
  * @author cold
  * @version DistributeTaskExecuter, v 0.1 2020/5/13 9:59 DistributeTaskExecuterImpl Exp $
  */
-@Singleton
 public class DistributeTaskExecuter {
 
 	private static final Logger log = LoggerFactory.getLogger(DistributeTaskExecuter.class);

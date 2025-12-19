@@ -1,6 +1,5 @@
 package com.bench.xtask;
 
-import com.bench.lang.base.list.utils.ListUtils;
 import com.bench.xtask.register.DistributeTaskRegister;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -30,7 +29,7 @@ public class DistributeTaskComponent implements ApplicationRunner {
      */
     public void registered() {
         //如果为空则不注册
-        if (ListUtils.isEmpty(tasks)) {
+        if (tasks == null || tasks.isEmpty()) {
             return;
         }
         distributeTaskRegister.registered(tasks);
@@ -38,7 +37,7 @@ public class DistributeTaskComponent implements ApplicationRunner {
     }
 
     @Override
-    public void run(ApplicationArguments args) throws Exception {
+    public void run(ApplicationArguments args) {
         registered();
     }
 }
